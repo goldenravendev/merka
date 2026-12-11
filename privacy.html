@@ -1,0 +1,127 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Мерка — политика конфиденциальности / Privacy policy</title><style>
+body{font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;color:#1d2433;background:#f7f8fa}
+main{max-width:820px;margin:0 auto;padding:24px 18px 64px;background:#fff;min-height:100vh}
+h1{font-size:26px;margin:.2em 0 .6em}h2{font-size:19px;margin:1.6em 0 .5em}
+table{border-collapse:collapse;width:100%;font-size:14px;margin:.6em 0}td,th{border:1px solid #d9dde5;padding:6px 8px;text-align:left;vertical-align:top}
+th{background:#f0f2f6}blockquote{margin:0 0 1em;padding:8px 12px;background:#fff7e0;border-left:4px solid #e0a800}
+nav{display:flex;gap:8px;margin-bottom:12px}nav button{border:1px solid #c5cbd6;background:#fff;border-radius:16px;padding:4px 12px;cursor:pointer}
+nav button.on{background:#1d4ed8;color:#fff;border-color:#1d4ed8}section{display:none}section.on{display:block}
+code{background:#f0f2f6;padding:1px 4px;border-radius:4px}a{color:#1d4ed8}
+</style></head><body><main><nav><button data-l="ru" onclick="show('ru')">Русский</button><button data-l="uk" onclick="show('uk')">Українська</button><button data-l="en" onclick="show('en')">English</button></nav><section lang="ru"><h1>Политика конфиденциальности приложения «Мерка»</h1>
+<p>Дата вступления в силу: 11 декабря 2026. Разработчик: Golden Raven Studio («мы»). Связь: goldenravensupport@gmail.com.</p>
+<p>«Мерка» — приложение для расчёта материалов, смет и учёта ремонта. Основная работа идёт <b>на вашем телефоне без интернета</b>. Эта политика объясняет, какие данные есть в приложении, какие уходят с телефона и зачем.</p>
+<h2>1. Данные, которые остаются на телефоне</h2>
+<p>Объекты, комнаты и их размеры, расчёты, сметы, прайс, покупки, расходы, этапы, акты, фото, данные заказчиков (имя, телефон, адрес), реквизиты для документов. Всё хранится в зашифрованной базе (SQLCipher, ключ защищён Android Keystore). Мы их не получаем и не видим.</p>
+<p>Из фото при сохранении удаляются геометки (EXIF). Контакты и геолокация телефона не запрашиваются.</p>
+<h2>2. Данные, которые уходят с телефона</h2>
+<table><tr><th>Что</th><th>Куда</th><th>Зачем</th><th>Когда</th></tr><tr><td>Адрес почты (из вашего аккаунта Google при входе через Google; из Facebook при входе через Facebook, если Facebook его передал)</td><td>наш сервер (Supabase, ЕС)</td><td>вход в аккаунт</td><td>только если вы вошли в аккаунт</td></tr><tr><td>Номер пользователя Telegram (имя, ник, телефон и фото не сохраняются)</td><td>наш сервер (Supabase, ЕС)</td><td>вход через Telegram</td><td>только если вы вошли через Telegram</td></tr><tr><td>ID установки (случайный, не связан с устройством)</td><td>наш сервер</td><td>защита прав Pro и промокодов от копирования</td><td>при входе, вводе промокода и проверке Pro</td></tr><tr><td>Данные покупки (продукт, статус, даты, номер заказа, хеш токена Google Play; хеш ID установки — не больше 5 установок на покупку)</td><td>наш сервер и Google Play</td><td>проверка покупки Pro, в том числе без аккаунта</td><td>при покупке, продлении и «Восстановить покупки»</td></tr><tr><td>Обезличенные счётчики: режим, страна, версия приложения, число объектов, комнат, расчётов, смет, дата последней активности</td><td>наш сервер</td><td>статистика и лимиты сервиса</td><td>раз в сутки, если вы вошли</td></tr><tr><td>Введённый промокод и дата</td><td>наш сервер</td><td>чтобы код не использовали повторно</td><td>только если вы ввели промокод</td></tr><tr><td>Служебная заметка поддержки об аккаунте (например, почему выдан Pro)</td><td>наш сервер</td><td>чтобы помочь вам при повторном обращении</td><td>только если вы писали нам или мы выдали вам Pro вручную</td></tr><tr><td>Зашифрованная резервная копия <code>.mrk</code></td><td>ваш Google Диск: резервная копия Android, скрытая папка приложения на вашем Диске (если включена) или место, которое вы выбрали сами; на наш сервер копии не отправляются</td><td>восстановление данных</td><td>автоматически, если вы не выключили автокопию; копия зашифрована ключом приложения или вашим паролем</td></tr><tr><td>События использования без личных данных (например «создан расчёт плитки»)</td><td>Google Firebase Analytics</td><td>улучшение приложения</td><td>только если вы разрешили (вопрос на главном экране или «Настройки»)</td></tr><tr><td>Отчёты о сбоях (модель телефона, версия Android, место ошибки)</td><td>Google Firebase Crashlytics</td><td>исправление ошибок</td><td>только если вы разрешили (вопрос на главном экране или «Настройки»)</td></tr><tr><td>IP-адрес и время запроса</td><td>технические журналы нашего хостинга (Supabase)</td><td>работа и защита сервера</td><td>при любом обращении приложения к серверу; в аккаунт не записывается</td></tr><tr><td>Проверка подлинности приложения</td><td>Google Play Integrity</td><td>защита от изменённых копий</td><td>при проверке Pro</td></tr></table>
+<p>Резервная копия шифруется <b>на телефоне</b> (AES-256-GCM). По умолчанию — ключом приложения: такую копию может открыть «Мерка» на любом телефоне, поэтому не передавайте файл посторонним. Если вы зададите пароль копии, ключ получается из него (Argon2id), и без пароля копию не прочитает никто, включая нас. Мы ваших копий не получаем. Размеры комнат, сметы, суммы, фото и данные заказчиков на сервер в читаемом виде не попадают.</p>
+<p>В события аналитики не входят имена, телефоны, адреса и суммы.</p>
+<h2>3. Чего мы не делаем</h2>
+<ul>
+<li>Не показываем рекламу и не передаём данные рекламным сетям.</li>
+<li>Не продаём данные.</li>
+<li>Не используем данные для автоматизированных решений, влияющих на вас.</li>
+<li>Оплату принимает только Google Play; данные карты мы не получаем.</li>
+</ul>
+<h2>4. Сроки хранения</h2>
+<ul>
+<li>Данные на телефоне — пока вы их не удалите (удалённые записи окончательно стираются через 30 дней).</li>
+<li>Аккаунт, права, счётчики и заметки поддержки — до удаления аккаунта. Отметка об использованном промокоде остаётся без привязки к вам.</li>
+<li>Копии на вашем Google Диске хранятся у вас; удалить их можно в Google Диске (скрытая папка приложения удаляется в настройках Диска → «Управление приложениями»).</li>
+<li>Данные о покупках — после удаления аккаунта остаются без привязки к вам столько, сколько нужно для возвратов и требований Google и налогового учёта.</li>
+<li>Резервные копии сервера — 14 дней.</li>
+<li>Firebase — по правилам Google (аналитика до 14 месяцев, сбои до 90 дней).</li>
+</ul>
+<h2>5. Ваши права</h2>
+<p>Вы можете: получить свои данные (экспорт в приложении: PDF, Excel, ZIP, <code>.mrk</code>), исправить их, удалить, отозвать согласие на аналитику и отчёты о сбоях («Настройки»), подать жалобу в орган защиты данных вашей страны.</p>
+<p><b>Удалить аккаунт и данные сервера:</b> «Настройки → Аккаунт → Удалить аккаунт и данные». Удаляются аккаунт, права, счётчики и заметки поддержки. Без доступа к приложению — по инструкции на странице «Удаление аккаунта» (ссылка — в карточке приложения в Google Play) или письмом на goldenravensupport@gmail.com с адреса аккаунта; срок — до 30 дней.</p>
+<p><b>Покупка без аккаунта:</b> на сервере хранятся только номер заказа и хеши (не сам токен и не ID установки). Удалить их можно письмом на goldenravensupport@gmail.com с номером заказа Google Play; Pro после этого вернётся только кнопкой «Восстановить покупки».</p>
+<p><b>Промокод без аккаунта:</b> на сервере хранятся код, дата и ID установки, чтобы Pro работал на этом телефоне. При входе запись привязывается к аккаунту и удаляется вместе с ним. Без входа удалить её можно письмом на goldenravensupport@gmail.com с кодом и датой; Pro по этому коду тогда выключится.</p>
+<p><b>Удалить данные на телефоне:</b> «Настройки → Удалить все данные» или удаление приложения.</p>
+<h2>6. Дети</h2>
+<p>Приложение предназначено для взрослых и не рассчитано на детей до 16 лет. Мы сознательно не собираем данные детей.</p>
+<h2>7. Обработчики данных</h2>
+<p>Supabase Inc. (сервер, регион ЕС), Google LLC (Google Play, Firebase, Google Диск, Play Integrity); при входе через них — Meta Platforms (Facebook) и Telegram (подтверждение входа; они видят, что вы входите в Мерку). Передача данных за пределы ЕС у Google происходит по стандартным договорным условиям.</p>
+<h2>8. Изменения</h2>
+<p>О существенных изменениях политики мы сообщим в приложении. Дата последней редакции — в начале документа.</p></section><section lang="uk"><h1>Політика конфіденційності застосунку «Мерка»</h1>
+<p>Дата набрання чинності: 11 грудня 2026. Розробник: Golden Raven Studio («ми»). Зв'язок: goldenravensupport@gmail.com.</p>
+<p>«Мерка» — застосунок для розрахунку матеріалів, кошторисів і обліку ремонту. Основна робота відбувається <b>на вашому телефоні без інтернету</b>. Ця політика пояснює, які дані є в застосунку, які залишають телефон і навіщо.</p>
+<h2>1. Дані, що залишаються на телефоні</h2>
+<p>Об'єкти, кімнати та їхні розміри, розрахунки, кошториси, прайс, покупки, витрати, етапи, акти, фото, дані замовників (ім'я, телефон, адреса), реквізити для документів. Усе зберігається в зашифрованій базі (SQLCipher, ключ захищений Android Keystore). Ми їх не отримуємо і не бачимо.</p>
+<p>З фото під час збереження видаляються геомітки (EXIF). Контакти й геолокація телефону не запитуються.</p>
+<h2>2. Дані, що залишають телефон</h2>
+<table><tr><th>Що</th><th>Куди</th><th>Навіщо</th><th>Коли</th></tr><tr><td>Адреса пошти (з вашого акаунта Google під час входу через Google; з Facebook під час входу через Facebook, якщо Facebook її передав)</td><td>наш сервер (Supabase, ЄС)</td><td>вхід в акаунт</td><td>лише якщо ви ввійшли в акаунт</td></tr><tr><td>Номер користувача Telegram (ім'я, нік, телефон і фото не зберігаються)</td><td>наш сервер (Supabase, ЄС)</td><td>вхід через Telegram</td><td>лише якщо ви ввійшли через Telegram</td></tr><tr><td>ID встановлення (випадковий, не пов'язаний із пристроєм)</td><td>наш сервер</td><td>захист прав Pro і промокодів від копіювання</td><td>під час входу, введення промокоду й перевірки Pro</td></tr><tr><td>Дані покупки (продукт, статус, дати, номер замовлення, хеш токена Google Play; хеш ID встановлення — не більше 5 встановлень на покупку)</td><td>наш сервер і Google Play</td><td>перевірка покупки Pro, зокрема без акаунта</td><td>під час покупки, продовження й «Відновити покупки»</td></tr><tr><td>Знеособлені лічильники: режим, країна, версія застосунку, кількість об'єктів, кімнат, розрахунків, кошторисів, дата останньої активності</td><td>наш сервер</td><td>статистика й ліміти сервісу</td><td>раз на добу, якщо ви ввійшли</td></tr><tr><td>Введений промокод і дата</td><td>наш сервер</td><td>щоб код не використали повторно</td><td>лише якщо ви ввели промокод</td></tr><tr><td>Службова нотатка підтримки про акаунт (наприклад, чому видано Pro)</td><td>наш сервер</td><td>щоб допомогти вам під час повторного звернення</td><td>лише якщо ви писали нам або ми видали вам Pro вручну</td></tr><tr><td>Зашифрована резервна копія <code>.mrk</code></td><td>ваш Google Диск: резервна копія Android, прихована папка застосунку на вашому Диску (якщо ввімкнена) або місце, яке ви обрали самі; на наш сервер копії не надсилаються</td><td>відновлення даних</td><td>автоматично, якщо ви не вимкнули автокопію; копія зашифрована ключем застосунку або вашим паролем</td></tr><tr><td>Події використання без особистих даних (наприклад «створено розрахунок плитки»)</td><td>Google Firebase Analytics</td><td>покращення застосунку</td><td>лише якщо ви дозволили (питання на головному екрані або «Налаштування»)</td></tr><tr><td>Звіти про збої (модель телефона, версія Android, місце помилки)</td><td>Google Firebase Crashlytics</td><td>виправлення помилок</td><td>лише якщо ви дозволили (питання на головному екрані або «Налаштування»)</td></tr><tr><td>IP-адреса й час запиту</td><td>технічні журнали нашого хостингу (Supabase)</td><td>робота й захист сервера</td><td>під час будь-якого звернення застосунку до сервера; в акаунт не записується</td></tr><tr><td>Перевірка справжності застосунку</td><td>Google Play Integrity</td><td>захист від змінених копій</td><td>під час перевірки Pro</td></tr></table>
+<p>Резервна копія шифрується <b>на телефоні</b> (AES-256-GCM). За замовчуванням — ключем застосунку: таку копію може відкрити «Мерка» на будь-якому телефоні, тому не передавайте файл стороннім. Якщо ви задасте пароль копії, ключ виводиться з нього (Argon2id), і без пароля копію не прочитає ніхто, зокрема ми. Ваших копій ми не отримуємо. Розміри кімнат, кошториси, суми, фото й дані замовників на сервер у відкритому вигляді не потрапляють.</p>
+<p>До подій аналітики не входять імена, телефони, адреси й суми.</p>
+<h2>3. Чого ми не робимо</h2>
+<ul>
+<li>Не показуємо рекламу і не передаємо дані рекламним мережам.</li>
+<li>Не продаємо дані.</li>
+<li>Не використовуємо дані для автоматизованих рішень, що впливають на вас.</li>
+<li>Оплату приймає лише Google Play; дані картки ми не отримуємо.</li>
+</ul>
+<h2>4. Строки зберігання</h2>
+<ul>
+<li>Дані на телефоні — доки ви їх не видалите (видалені записи остаточно стираються через 30 днів).</li>
+<li>Акаунт, права, лічильники й нотатки підтримки — до видалення акаунта. Позначка про використаний промокод залишається без прив'язки до вас.</li>
+<li>Копії на вашому Google Диску зберігаються у вас; видалити їх можна в Google Диску (прихована папка застосунку видаляється в налаштуваннях Диска → «Керування застосунками»).</li>
+<li>Дані про покупки — після видалення акаунта залишаються без прив'язки до вас стільки, скільки потрібно для повернень, вимог Google і податкового обліку.</li>
+<li>Резервні копії сервера — 14 днів.</li>
+<li>Firebase — за правилами Google (аналітика до 14 місяців, збої до 90 днів).</li>
+</ul>
+<h2>5. Ваші права</h2>
+<p>Ви можете: отримати свої дані (експорт у застосунку: PDF, Excel, ZIP, <code>.mrk</code>), виправити їх, видалити, відкликати згоду на аналітику та звіти про збої («Налаштування»), подати скаргу до органу захисту даних вашої країни.</p>
+<p><b>Видалити акаунт і дані сервера:</b> «Налаштування → Акаунт → Видалити акаунт і дані». Видаляються акаунт, права, лічильники й нотатки підтримки. Без доступу до застосунку — за інструкцією на сторінці «Видалення акаунта» (посилання — у картці застосунку в Google Play) або листом на goldenravensupport@gmail.com з адреси акаунта; строк — до 30 днів.</p>
+<p><b>Покупка без акаунта:</b> на сервері зберігаються лише номер замовлення й хеші (не сам токен і не ID встановлення). Видалити їх можна листом на goldenravensupport@gmail.com з номером замовлення Google Play; Pro після цього повернеться лише кнопкою «Відновити покупки».</p>
+<p><b>Промокод без акаунта:</b> на сервері зберігаються код, дата й ID встановлення, щоб Pro працював на цьому телефоні. Під час входу запис прив'язується до акаунта й видаляється разом із ним. Без входу видалити його можна листом на goldenravensupport@gmail.com з кодом і датою; Pro за цим кодом тоді вимкнеться.</p>
+<p><b>Видалити дані на телефоні:</b> «Налаштування → Видалити всі дані» або видалення застосунку.</p>
+<h2>6. Діти</h2>
+<p>Застосунок призначений для дорослих і не розрахований на дітей до 16 років. Ми свідомо не збираємо дані дітей.</p>
+<h2>7. Обробники даних</h2>
+<p>Supabase Inc. (сервер, регіон ЄС), Google LLC (Google Play, Firebase, Google Диск, Play Integrity); під час входу через них — Meta Platforms (Facebook) і Telegram (підтвердження входу; вони бачать, що ви входите в Мерку). Передавання даних за межі ЄС у Google відбувається за стандартними договірними умовами.</p>
+<h2>8. Зміни</h2>
+<p>Про суттєві зміни політики ми повідомимо в застосунку. Дата останньої редакції — на початку документа.</p></section><section lang="en"><h1>Merka Privacy Policy</h1>
+<p>Effective date: 11 December 2026. Developer: Golden Raven Studio ("we"). Contact: goldenravensupport@gmail.com.</p>
+<p>Merka is an app for calculating materials, preparing estimates and tracking renovation work. It works mainly <b>on your phone, offline</b>. This policy explains what data the app holds, what leaves your phone and why.</p>
+<h2>1. Data that stays on your phone</h2>
+<p>Projects, rooms and their dimensions, calculations, estimates, price lists, purchases, expenses, stages, acts, photos, customer details (name, phone, address) and the business details printed on documents. All of it is stored in an encrypted database (SQLCipher, key protected by Android Keystore). We do not receive or see it.</p>
+<p>Location tags (EXIF) are removed from photos when they are saved. The app does not request your contacts or location.</p>
+<h2>2. Data that leaves your phone</h2>
+<table><tr><th>What</th><th>Where</th><th>Why</th><th>When</th></tr><tr><td>Email address (from your Google account when you sign in with Google; from Facebook when you sign in with Facebook, if Facebook shares it)</td><td>our server (Supabase, EU)</td><td>signing in</td><td>only if you sign in</td></tr><tr><td>Telegram user number (your name, username, phone and photo are not stored)</td><td>our server (Supabase, EU)</td><td>signing in with Telegram</td><td>only if you sign in with Telegram</td></tr><tr><td>Installation ID (random, not tied to the device)</td><td>our server</td><td>protecting Pro and promo codes from being copied</td><td>when signing in, redeeming a promo code and checking Pro</td></tr><tr><td>Purchase data (product, status, dates, order number, hash of the Google Play token; hash of the installation ID — up to 5 installs per purchase)</td><td>our server and Google Play</td><td>verifying a Pro purchase, including without an account</td><td>on purchase, renewal and “Restore purchases”</td></tr><tr><td>Anonymous counters: mode, country, app version, number of projects, rooms, calculations and estimates, date of last activity</td><td>our server</td><td>statistics and service limits</td><td>once a day, if you are signed in</td></tr><tr><td>Promo code you enter and the date</td><td>our server</td><td>to stop a code being used twice</td><td>only if you enter a promo code</td></tr><tr><td>Internal support note about your account (for example, why Pro was granted)</td><td>our server</td><td>to help you if you contact us again</td><td>only if you wrote to us or we granted you Pro manually</td></tr><tr><td>Encrypted backup <code>.mrk</code></td><td>your Google Drive: Android backup, the app's hidden folder on your Drive (if turned on) or a place you pick yourself; backups are not sent to our server</td><td>restoring your data</td><td>automatically unless you turn autocopy off; the backup is encrypted with the app's key or your password</td></tr><tr><td>Usage events without personal data (for example "tile calculation created")</td><td>Google Firebase Analytics</td><td>improving the app</td><td>only if you allow it (question on the home screen or Settings)</td></tr><tr><td>Crash reports (phone model, Android version, where the error happened)</td><td>Google Firebase Crashlytics</td><td>fixing bugs</td><td>only if you allow it (question on the home screen or Settings)</td></tr><tr><td>IP address and time of the request</td><td>technical logs of our hosting provider (Supabase)</td><td>running and protecting the server</td><td>whenever the app contacts the server; not saved to your account</td></tr><tr><td>App authenticity check</td><td>Google Play Integrity</td><td>protection against modified copies</td><td>when checking Pro</td></tr></table>
+<p>The backup is encrypted <b>on your phone</b> (AES-256-GCM). By default it uses the app's key: Merka on any phone can open such a backup, so do not give the file to strangers. If you set a backup password, the key is derived from it (Argon2id), and without the password nobody can read the backup, including us. We never receive your backups. Room sizes, estimates, amounts, photos and customer details never reach the server in readable form.</p>
+<p>Analytics events do not include names, phone numbers, addresses or amounts.</p>
+<h2>3. What we do not do</h2>
+<ul>
+<li>We do not show ads or share data with ad networks.</li>
+<li>We do not sell data.</li>
+<li>We do not use your data for automated decisions that affect you.</li>
+<li>Payments are handled only by Google Play; we never receive card details.</li>
+</ul>
+<h2>4. Retention</h2>
+<ul>
+<li>Data on your phone: until you delete it (deleted items are erased for good after 30 days).</li>
+<li>Account, entitlements, counters and support notes: until you delete your account. A record that a promo code was used is kept without a link to you.</li>
+<li>Backups on your Google Drive stay with you; you can delete them in Google Drive (the app's hidden folder is removed in Drive settings → Manage apps).</li>
+<li>Purchase records: after account deletion they are kept, no longer linked to you, as long as needed for refunds, Google requirements and tax records.</li>
+<li>Server backups: 14 days.</li>
+<li>Firebase: under Google's rules (analytics up to 14 months, crashes up to 90 days).</li>
+</ul>
+<h2>5. Your rights</h2>
+<p>You can access your data (export in the app: PDF, Excel, ZIP, <code>.mrk</code>), correct it, delete it, withdraw consent to analytics and crash reports (Settings), and complain to the data protection authority in your country.</p>
+<p><b>Delete your account and server data:</b> Settings → Account → Delete account and data. This deletes the account, entitlements, counters and support notes. Without access to the app, follow the "Deleting your Merka account" page (linked from the app's Google Play listing) or email goldenravensupport@gmail.com from the account address; we process requests within 30 days.</p>
+<p><b>Purchase without an account:</b> the server keeps only the order number and hashes (not the token itself, not the installation ID). To delete them, email goldenravensupport@gmail.com with your Google Play order number; Pro will then come back only via “Restore purchases”.</p>
+<p><b>Promo code without an account:</b> the server keeps the code, the date and the installation ID so that Pro works on this phone. When you sign in, the record is tied to your account and deleted with it. Without an account, you can ask us to delete it by writing to goldenravensupport@gmail.com with the code and the date; Pro from that code will then turn off.</p>
+<p><b>Delete data on the phone:</b> Settings → Delete all data, or uninstall the app.</p>
+<h2>6. Children</h2>
+<p>The app is meant for adults and is not directed at children under 16. We do not knowingly collect children's data.</p>
+<h2>7. Processors</h2>
+<p>Supabase Inc. (server, EU region), Google LLC (Google Play, Firebase, Google Drive, Play Integrity); when you sign in with them — Meta Platforms (Facebook) and Telegram (confirming the sign-in; they see that you sign in to Merka). Google transfers data outside the EU under Standard Contractual Clauses.</p>
+<h2>8. Changes</h2>
+<p>We will announce significant changes to this policy in the app. The date of the latest version is at the top.</p></section></main><script>
+function show(l){document.querySelectorAll('section').forEach(s=>s.classList.toggle('on',s.lang===l));
+document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));document.documentElement.lang=l;}
+(function(){var h=location.hash.slice(1),n=(navigator.language||'en').slice(0,2).toLowerCase();
+var ex=['be','kk','ky','uz','tg','tk','hy','az','ka','lv','lt','et'];
+var l=['ru','uk','en'].indexOf(h)>=0?h:(['ru','uk','en'].indexOf(n)>=0?n:(ex.indexOf(n)>=0?'ru':'en'));show(l);})();
+</script></body></html>
